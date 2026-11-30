@@ -1,5 +1,7 @@
 
 def get_rate_per_kg(destination):
+    if destination=="domestic":
+        return 5.0
     """
     Returns 5.0 for Domestic, 15.0 for International.
     """
@@ -7,6 +9,9 @@ def get_rate_per_kg(destination):
     pass
 
 def get_express_charge(is_express):
+    if is_express=="international":
+        return 15.0
+
     """
     Returns 10.0 if is_express is True, otherwise 0.0.
     """
@@ -14,6 +19,8 @@ def get_express_charge(is_express):
     pass
 
 def calculate_shipping_quote(weight, destination, is_express):
+    rate = destination * is_express
+    
     """
     Calculates final quote: (weight * rate) + express_charge
     """
