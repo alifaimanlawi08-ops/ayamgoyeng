@@ -1,10 +1,10 @@
 # Lab 01 Exercise 1: Road Trip Budgeter
-def is_budget_sufficient (one_way_km,budget):
-    total_distance = one_way_km * 2
-    fuel_needed = total_distance / 10
-    total_cost = fuel_needed * 2 
+# Write your code below:
 
-    return total_cost <= budget
+def is_budget_sufficient(one_way_km, km_per_liter, price_per_liter, budget):
+    # TODO: Implement this function
+    # Calculate round trip cost and checks if within budget
+    pass
 
-print(is_budget_sufficient(100,40))
-print(is_budget_sufficient(100,39))
+# Test your code here
+print("Testing Road Trip Budgeter...")

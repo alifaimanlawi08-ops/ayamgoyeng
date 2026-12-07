@@ -1,13 +1,15 @@
 {
     "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
     "python.testing.pytestArgs": [
-        ".",
-        "--tb=short",
-        "--no-header",
-        "-q",
-        "--disable-warnings",
-        "--color=yes"
+        "labs"
     ],
     "python.testing.unittestEnabled": false,
-    "python.testing.pytestEnabled": true
+    "python.testing.pytestEnabled": true,
+    "python.testing.unittestArgs": [
+        "-v",
+        "-s",
+        ".",
+        "-p",
+        "*test*.py"
+    ]
 }
